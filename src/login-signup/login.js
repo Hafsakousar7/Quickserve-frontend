@@ -129,7 +129,6 @@ export default function Login() {
                 }}
                 aria-label={showPassword ? "Hide password" : "Show password"}
             >
-              {showPassword ? <FaEyeSlash /> : <FaEye />}
             </button>
           </label>
 
